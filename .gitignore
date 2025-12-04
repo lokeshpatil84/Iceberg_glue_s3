@@ -1,0 +1,6 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.pyc
+__pycache__/
